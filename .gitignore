@@ -8,8 +8,13 @@
 
 # Allowed files
 !.gitignore
-!*.ipynb
-!*_clean_*.csv
+!README.md
+!pyproject.toml
+!uv.lock
+!notebooks/*.ipynb
+!data/processed/*.csv
+!results/tables/*
+!results/figures/*.png
 
 # Optional: uncomment to also share the environment (recommended, lets others run `uv sync`)
 # !pyproject.toml

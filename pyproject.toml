@@ -1,0 +1,37 @@
+[project]
+name = "pwr-non-life-insurance"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "JulianSKYOO", email = "86639382+JulianSKYOO@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chainladder>=0.10.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "pyreadr>=0.5.9",
+    "rdata>=1.1.0",
+    "requests>=2.34.2",
+    "rpy2>=3.6.9",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "statsmodels>=0.15.0",
+]
+
+[project.scripts]
+pwr-non-life-insurance = "pwr_non_life_insurance:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "ruff>=0.17.7",
+]
